@@ -1,0 +1,7 @@
+openai
+anthropic
+google-genai
+PyPDF2
+python-docx
+reportlab
+python-dotenv

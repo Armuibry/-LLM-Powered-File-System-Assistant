@@ -1,0 +1,18 @@
+ROBERT TAYLOR
+robert.taylor@email.com  |  (555) 123-4009
+
+SUMMARY
+Security engineer with expertise in application security, penetration testing, and compliance. OSCP and CISSP certified. Python scripting for security automation.
+
+SKILLS
+Python, Security Auditing, Penetration Testing, OWASP, Burp Suite, Terraform, AWS Security, SOC 2, Incident Response
+
+EXPERIENCE
+Lead Security Engineer — SecureStack Inc. (2020 – Present)
+Established application security program reducing critical vulnerabilities by 90%. Built automated security scanning pipeline with Python and SAST/DAST tools.
+
+Security Analyst — CyberGuard Services (2017 – 2020)
+Conducted penetration tests for 50+ clients across fintech and healthcare. Authored security policies and led incident response for critical breaches.
+
+EDUCATION
+M.S. Cybersecurity, NYU Tandon School of Engineering, 2017

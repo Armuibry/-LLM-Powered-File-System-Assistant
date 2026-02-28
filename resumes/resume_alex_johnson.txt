@@ -1,0 +1,18 @@
+ALEX JOHNSON
+alex.johnson@email.com  |  (555) 123-4003
+
+SUMMARY
+Machine learning engineer with expertise in NLP and computer vision. Published 3 papers on transformer architectures. Experience deploying ML models at scale.
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, NLP, Computer Vision, MLOps, Hugging Face, SQL
+
+EXPERIENCE
+ML Engineer — AI Solutions Ltd. (2021 – Present)
+Designed and deployed NLP models for document classification achieving 94% accuracy. Built ML pipelines using Kubeflow and MLflow.
+
+Data Scientist — Insight Analytics (2018 – 2021)
+Developed predictive models for customer churn reducing attrition by 25%. Created dashboards with Python and Plotly for executive reporting.
+
+EDUCATION
+M.S. Artificial Intelligence, Carnegie Mellon University, 2018

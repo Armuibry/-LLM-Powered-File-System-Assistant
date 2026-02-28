@@ -1,0 +1,15 @@
+John Doe - Summary
+
+- Senior Python developer with 8 years of experience in backend systems, REST APIs, and cloud infrastructure.
+- Specializes in clean code, automated testing, microservices, and performance optimization.
+
+Key Skills
+- Python, Django, Flask, PostgreSQL, AWS, Docker, CI/CD, Redis, Celery.
+
+Experience Highlights
+- Led a 5‑engineer team at TechCorp Inc., reducing API latency by 40%.
+- Built ETL pipelines processing 2M+ records daily at DataFlow Systems.
+- Developed REST APIs and integrated third‑party payment services.
+
+Education
+- B.S. Computer Science, MIT (2016).

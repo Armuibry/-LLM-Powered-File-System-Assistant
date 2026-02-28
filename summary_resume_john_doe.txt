@@ -1,0 +1,25 @@
+Resume Summary for John Doe
+
+Name: John Doe
+Email: john.doe@email.com
+Phone: (555) 123-4001
+
+Professional Summary:
+Senior Python developer with 8 years of experience in backend systems, REST APIs, and cloud infrastructure. Strong focus on clean code, automated testing, and performance optimization.
+
+Key Skills:
+- Programming Languages: Python, Django, Flask
+- Databases & Caching: PostgreSQL, Redis
+- Cloud & DevOps: AWS, Docker, CI/CD, Celery
+- Data Engineering: ETL pipelines, large‑scale data processing
+
+Professional Experience:
+1. Senior Backend Engineer – TechCorp Inc. (2020‑Present)
+   • Led a 5‑engineer team building microservices in Python/Django.
+   • Reduced API latency by 40% via query optimization and Redis caching.
+2. Python Developer – DataFlow Systems (2017‑2020)
+   • Developed ETL pipelines processing >2 M records daily.
+   • Built Flask‑based REST APIs and integrated third‑party payment services.
+
+Education:
+B.S. Computer Science, MIT, 2016
