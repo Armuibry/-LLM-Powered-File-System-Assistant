@@ -1,0 +1,56 @@
+{
+  "job_description": "Senior Python developer with AWS experience",
+  "top_matches": [
+    {
+      "candidate_name": "John Doe",
+      "resume_path": "/Users/betalectic/Desktop/LLM-Powered File System Assistant/resumes/resume_john_doe.pdf",
+      "match_score": 57.6,
+      "matched_skills": [
+        "FLASK",
+        "DOCKER",
+        "CI/CD",
+        "DJANGO",
+        "AWS",
+        "PYTHON"
+      ],
+      "relevant_excerpts": [
+        "SUMMARY\nSenior Python developer with 8 years of experience in backend systems, REST APIs, and\ncloud infrastructure. Passionate about clean code and automated testing.",
+        "SKILLS\nPython, Django, Flask, PostgreSQL, AWS, Docker, CI/CD, Redis, Celery",
+        "EXPERIENCE\nSenior Backend Engineer \u2014 TechCorp Inc. (2020 \u2013 Present)\nLed a team of 5 engineers building microservices in Python/Django. Reduced API latency by\n40% through query optimization and caching..."
+      ],
+      "reasoning": "Partial match with 29% semantic similarity. Has strong technical background with 6 skills including FLASK, DOCKER, CI/CD. Extensive experience (9 years)."
+    },
+    {
+      "candidate_name": "Lisa Wang",
+      "resume_path": "/Users/betalectic/Desktop/LLM-Powered File System Assistant/resumes/resume_lisa_wang.docx",
+      "match_score": 43.0,
+      "matched_skills": [
+        "REACT",
+        "DOCKER",
+        "AGILE",
+        "DJANGO",
+        "AWS",
+        "PYTHON"
+      ],
+      "relevant_excerpts": [
+        "Skills\nPython, Django, React, PostgreSQL, AWS, Docker, Agile, Product Management, Technical Writing"
+      ],
+      "reasoning": "Partial match with 23% semantic similarity. Has strong technical background with 6 skills including REACT, DOCKER, AGILE. Extensive experience (8 years)."
+    },
+    {
+      "candidate_name": "ROBERT TAYLOR",
+      "resume_path": "/Users/betalectic/Desktop/LLM-Powered File System Assistant/resumes/resume_robert_taylor.txt",
+      "match_score": 41.7,
+      "matched_skills": [
+        "AWS",
+        "PYTHON"
+      ],
+      "relevant_excerpts": [
+        "SKILLS\nPython, Security Auditing, Penetration Testing, OWASP, Burp Suite, Terraform, AWS Security, SOC 2, Incident Response"
+      ],
+      "reasoning": "Partial match with 21% semantic similarity. Has relevant skills: AWS, PYTHON. Extensive experience (9 years)."
+    }
+  ],
+  "total_candidates_found": 3,
+  "requirements_met": true
+}
