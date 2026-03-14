@@ -1,0 +1,18 @@
+Senior Data Scientist Position
+
+We are looking for a Senior Data Scientist with strong Python programming skills and experience in machine learning.
+
+Requirements:
+- 5+ years of experience in data science or machine learning
+- Strong Python programming skills
+- Experience with SQL and data visualization
+- Knowledge of machine learning frameworks like TensorFlow or PyTorch
+- Bachelor's degree in Computer Science, Statistics, or related field
+
+Responsibilities:
+- Develop and deploy machine learning models
+- Analyze large datasets and extract insights
+- Work with cross-functional teams to solve business problems
+- Present findings to stakeholders
+
+Skills: Python, SQL, Machine Learning, TensorFlow, PyTorch, Data Analysis

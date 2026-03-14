@@ -5,3 +5,7 @@ PyPDF2
 python-docx
 reportlab
 python-dotenv
+chromadb
+sentence-transformers
+numpy
+nltk

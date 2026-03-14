@@ -1,0 +1,23 @@
+{
+  "job_description": "Machine Learning engineer with Python and TensorFlow experience",
+  "top_matches": [
+    {
+      "candidate_name": "ALEX JOHNSON",
+      "resume_path": "/Users/betalectic/Desktop/LLM-Powered File System Assistant/resumes/resume_alex_johnson.txt",
+      "match_score": 34.8,
+      "matched_skills": [
+        "SCIKIT-LEARN",
+        "TENSORFLOW",
+        "SQL",
+        "PYTORCH",
+        "PYTHON"
+      ],
+      "relevant_excerpts": [
+        "SKILLS\nPython, PyTorch, TensorFlow, scikit-learn, NLP, Computer Vision, MLOps, Hugging Face, SQL"
+      ],
+      "reasoning": "Partial match with 23% semantic similarity. Has strong technical background with 5 skills including SCIKIT-LEARN, TENSORFLOW, SQL. Extensive experience (8 years)."
+    }
+  ],
+  "total_candidates_found": 1,
+  "requirements_met": false
+}
